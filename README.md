@@ -66,13 +66,3 @@ Random Forest achieved the highest accuracy while maintaining the lowest number 
 
 ---
 
-## Repository Contents
-
-```
-Cybersecurity_Intrusion_Detection.ipynb
-Cybersecurity_Intrusion_Detection_Report.pdf
-README.md
-requirements.txt
-```
-
----
